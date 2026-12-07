@@ -1,5 +1,7 @@
 # English Vocabulary Agent — AI Workflow Portfolio Demo
 
+### [Launch the live demo](https://dominicli104.github.io/ai-vocabulary-agent/)
+
 > **Public portfolio with fictional sample data.** This project documents an image-to-vocabulary learning workflow originally explored using ChatGPT, Google Drive, Notion and Gmail. The published HTML demo is **not connected** to those services and sends **no email**.
 
 ![Screenshot of the fictional interactive demonstration](demo-preview.png)
@@ -10,7 +12,7 @@ Vocabulary collected from screenshots and images can be difficult to organise an
 
 ## Try the interactive demonstration
 
-Open `index.html` locally, or enable GitHub Pages for the repository.
+The demo opens directly in your browser. No sign-in or setup is needed. To try it without uploading an image, use the sample transcript workflow below.
 
 1. Select one of three **fictional image transcripts**.
 2. Click **Extract sample terms** (fixed predefined matching; not actual OCR).
